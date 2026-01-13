@@ -1,0 +1,10 @@
+From: abhi1@rbtproject.org.in
+To: shashi@rbtproject.org.in
+Subject: Test Email
+
+Hello,
+
+This is a test email sent via curl and James SMTP server.
+
+Regards,
+James Server
